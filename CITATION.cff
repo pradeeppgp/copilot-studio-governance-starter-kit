@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this starter kit, please cite it as below."
+title: "Enterprise Copilot Studio Governance Starter Kit"
+type: software
+authors:
+  - family-names: Sharma
+    given-names: Pradeep
+version: 1.0.0
+date-released: 2026-12-09
+license: MIT
+repository-code: "https://github.com/pradeeppgp/copilot-studio-governance-starter-kit"
+url: "https://github.com/pradeeppgp/copilot-studio-governance-starter-kit"
+abstract: "A practical governance baseline, templates, and worked example for enterprise Microsoft Copilot Studio agents."
+keywords:
+  - Microsoft Copilot Studio
+  - Power Platform
+  - AI governance
+  - AI agents
+  - enterprise governance
